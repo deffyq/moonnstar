@@ -1,0 +1,243 @@
+/* ===========================
+   GENEL AYARLAR
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        to bottom,
+        #020111,
+        #081b4d,
+        #142850,
+        #1d3557
+    );
+
+    color:white;
+}
+
+/* ===========================
+   YILDIZLAR
+=========================== */
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    left:0;
+    top:0;
+    z-index:-2;
+
+    background-image:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(white 2px,transparent 2px),
+    radial-gradient(white 1.5px,transparent 1.5px);
+
+    background-size:
+    90px 90px,
+    150px 150px,
+    220px 220px;
+
+    animation:moveStars 60s linear infinite;
+}
+
+@keyframes moveStars{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-200px);
+    }
+
+}
+
+/* ===========================
+   AÇILIŞ
+=========================== */
+
+#intro{
+    position:absolute;
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-direction:column;
+}
+
+#intro h1{
+
+    font-size:55px;
+    text-align:center;
+    animation:fade 2s infinite alternate;
+
+}
+
+@keyframes fade{
+
+    from{
+        opacity:.3;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+/* ===========================
+   ANA SAYFA
+=========================== */
+
+.container{
+
+    display:none;
+    text-align:center;
+
+}
+
+.container h1{
+
+    font-size:55px;
+    margin-bottom:15px;
+
+}
+
+.container p{
+
+    font-size:20px;
+    opacity:.8;
+    margin-bottom:40px;
+
+}
+
+/* ===========================
+   BUTONLAR
+=========================== */
+
+.buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+
+}
+
+button{
+
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#yesBtn{
+
+    background:#ff77b7;
+    color:white;
+
+}
+
+#yesBtn:hover{
+
+    transform:scale(1.1);
+
+    box-shadow:0 0 25px #ff77b7;
+
+}
+
+#noBtn{
+
+    background:white;
+    color:black;
+
+}
+
+/* ===========================
+   FİNAL EKRANI
+=========================== */
+
+#finalScreen{
+
+    display:none;
+
+    text-align:center;
+
+}
+
+.cat{
+
+    font-size:120px;
+
+    animation:bounce 1.5s infinite;
+
+}
+
+@keyframes bounce{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+.banner{
+
+    background:white;
+
+    color:#222;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    box-shadow:0 0 25px rgba(255,255,255,.3);
+
+}
+
+.banner h1{
+
+    color:#ff4f93;
+
+    margin-bottom:10px;
+
+}
+
+.banner p{
+
+    font-size:22px;
+
+}
